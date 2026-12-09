@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | เมฆพัฒน์ ลำภาษี</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+* {
+    font-family: 'Prompt', sans-serif;
+}
+
+body {
+    background: #eef4fb;
+    color: #26384d;
+}
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #102d50, #071b34);
+    min-height: 100vh;
+    position: fixed;
+    width: 280px;
+    left: 0;
+    top: 0;
+    padding: 35px 25px;
+    color: white;
+    z-index: 1000;
+}
+
+.profile-img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 4px solid #45b8ff;
+    background: #244e77;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-size: 55px;
+    color: #8ed5ff;
+}
+
+.sidebar h4 {
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+.sidebar .subtitle {
+    color: #8ebee5;
+    font-size: 13px;
+}
+
+.nav-link {
+    color: #b7cce1;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-top: 7px;
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: #1976d2;
+    transform: translateX(5px);
+}
+
+.nav-link i {
+    margin-right: 10px;
+}
+
+.social a {
+    color: #8ecbff;
+    font-size: 22px;
+    margin: 0 9px;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 280px;
+    padding: 45px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #1264b4, #36a9ee);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(22,105,180,.2);
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.hero p {
+    color: #e1f2ff;
+}
+
+.hero .tag {
+    display: inline-block;
+    background: rgba(255,255,255,.18);
+    border: 1px solid rgba(255,255,255,.25);
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin: 4px;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #124b82;
+    margin-bottom: 22px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 4px;
+    background: #28a5ed;
+    border-radius: 5px;
+    margin-top: 9px;
+}
+
+.content-card {
+    background: white;
+    padding: 27px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(20,65,110,.06);
+    margin-bottom: 25px;
+    border: 1px solid #e7f0f9;
+}
+
+.info-icon {
+    width: 42px;
+    height: 42px;
+    background: #e4f3ff;
+    color: #1684d2;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.skill-item {
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 9px;
+    background: #e7f0f8;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #1684d2, #54c3ff);
+    border-radius: 20px;
+}
+
+.timeline {
+    border-left: 3px solid #c6e7ff;
+    padding-left: 25px;
+    margin-left: 8px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    background: #1684d2;
+    border: 3px solid #d5edff;
+    border-radius: 50%;
+    left: -33px;
+    top: 5px;
+}
+
+.date {
+    color: #1684d2;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.interest {
+    background: #f0f8ff;
+    color: #1769aa;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+footer {
+    color: #8296aa;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 25px 15px;
+    }
+
+    .hero {
+        padding: 35px 25px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar text-center">
+
+    <div class="profile-img">
+        <i class="bi bi-person-fill"></i>
+    </div>
+
+    <h4>เมฆพัฒน์ ลำภาษี</h4>
+    <div class="subtitle">PERSONAL RESUME</div>
+
+    <hr class="border-secondary my-4">
+
+    <nav class="nav flex-column text-start">
+
+        <a class="nav-link active" href="#home">
+            <i class="bi bi-house-door"></i> หน้าหลัก
+        </a>
+
+        <a class="nav-link" href="#about">
+            <i class="bi bi-person"></i> เกี่ยวกับฉัน
+        </a>
+
+        <a class="nav-link" href="#education">
+            <i class="bi bi-mortarboard"></i> ประวัติการศึกษา
+        </a>
+
+        <a class="nav-link" href="#experience">
+            <i class="bi bi-briefcase"></i> ประสบการณ์
+        </a>
+
+        <a class="nav-link" href="#skills">
+            <i class="bi bi-code-slash"></i> ทักษะความสามารถ
+        </a>
+
+        <a class="nav-link" href="#contact">
+            <i class="bi bi-envelope"></i> ติดต่อฉัน
+        </a>
+
+    </nav>
+
+    <hr class="border-secondary my-4">
+
+    <p class="subtitle">FOLLOW ME</p>
+
+    <div class="social">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-github"></i></a>
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- HOME -->
+    <section class="hero mb-4" id="home">
+
+        <span class="tag">WELCOME TO MY RESUME</span>
+
+        <h1 class="mt-3">
+            สวัสดีครับ 👋<br>
+            ผมชื่อ เมฆพัฒน์ ลำภาษี
+        </h1>
+
+        <p class="mt-3">
+            ยินดีต้อนรับเข้าสู่เว็บไซต์แนะนำตัวและประวัติส่วนตัวของผม
+            <br>
+            พร้อมเรียนรู้ พัฒนาตัวเอง และสร้างสรรค์สิ่งใหม่ ๆ อยู่เสมอ
+        </p>
+
+        <div class="mt-4">
+            <span class="tag">Creative</span>
+            <span class="tag">Technology</span>
+            <span class="tag">Development</span>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="content-card">
+
+        <h3 class="section-title">เกี่ยวกับฉัน</h3>
+
+        <p class="text-secondary">
+            ผมเป็นคนที่มีความสนใจในด้านเทคโนโลยีและการพัฒนาตนเอง
+            มีความกระตือรือร้นในการเรียนรู้สิ่งใหม่ ๆ
+            พร้อมนำความรู้และความสามารถมาประยุกต์ใช้
+            เพื่อสร้างผลงานที่มีคุณภาพ
+        </p>
+
+        <div class="row g-3 mt-3">
+
+            <div class="col-md-6">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="info-icon">
+                        <i class="bi bi-person"></i>
+                    </div>
+                    <div>
+                        <small class="text-secondary">ชื่อ - นามสกุล</small>
+                        <div class="fw-medium">เมฆพัฒน์ ลำภาษี</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="info-icon">
+                        <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <div>
+                        <small class="text-secondary">ที่อยู่</small>
+                        <div class="fw-medium">ระบุที่อยู่ของคุณ</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="info-icon">
+                        <i class="bi bi-calendar"></i>
+                    </div>
+                    <div>
+                        <small class="text-secondary">วันเกิด</small>
+                        <div class="fw-medium">ระบุวันเกิดของคุณ</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="info-icon">
+                        <i class="bi bi-envelope"></i>
+                    </div>
+                    <div>
+                        <small class="text-secondary">อีเมล</small>
+                        <div class="fw-medium">your@email.com</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="content-card">
+
+        <h3 class="section-title">ประวัติการศึกษา</h3>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="date">ปี พ.ศ. XXXX - ปัจจุบัน</span>
+                <h5 class="fw-semibold mt-2">ระดับการศึกษาปัจจุบัน</h5>
+                <p class="text-secondary mb-0">
+                    ชื่อสถานศึกษา / คณะ / สาขาวิชา
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="date">ปี พ.ศ. XXXX - XXXX</span>
+                <h5 class="fw-semibold mt-2">ระดับการศึกษาก่อนหน้า</h5>
+                <p class="text-secondary mb-0">
+                    ชื่อสถานศึกษา
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="content-card">
+
+        <h3 class="section-title">ประสบการณ์และผลงาน</h3>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="date">PROJECT 01</span>
+                <h5 class="fw-semibold mt-2">ผลงานหรือโปรเจกต์ของฉัน</h5>
+                <p class="text-secondary">
+                    อธิบายรายละเอียดผลงานที่เคยทำ
+                    หรือกิจกรรมที่เคยเข้าร่วม
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="date">PROJECT 02</span>
+                <h5 class="fw-semibold mt-2">กิจกรรมและประสบการณ์</h5>
+                <p class="text-secondary">
+                    อธิบายประสบการณ์ ความสำเร็จ
+                    หรือผลงานที่ภาคภูมิใจ
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="content-card">
+
+        <h3 class="section-title">ทักษะความสามารถ</h3>
+
+        <div class="skill-item">
+            <div class="d-flex justify-content-between mb-2">
+                <span>HTML / CSS</span>
+                <span class="text-primary">85%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:85%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <div class="d-flex justify-content-between mb-2">
+                <span>Bootstrap 5</span>
+                <span class="text-primary">80%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:80%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <div class="d-flex justify-content-between mb-2">
+                <span>JavaScript</span>
+                <span class="text-primary">65%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:65%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <div class="d-flex justify-content-between mb-2">
+                <span>Communication</span>
+                <span class="text-primary">90%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:90%"></div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INTEREST -->
+    <section class="content-card">
+
+        <h3 class="section-title">ความสนใจ</h3>
+
+        <div class="row g-3">
+
+            <div class="col-6 col-md-3">
+                <div class="interest">
+                    <i class="bi bi-laptop fs-3"></i>
+                    <p class="mt-2 mb-0">Technology</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="interest">
+                    <i class="bi bi-code-slash fs-3"></i>
+                    <p class="mt-2 mb-0">Coding</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="interest">
+                    <i class="bi bi-camera fs-3"></i>
+                    <p class="mt-2 mb-0">Photography</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="interest">
+                    <i class="bi bi-music-note-beamed fs-3"></i>
+                    <p class="mt-2 mb-0">Music</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="content-card">
+
+        <h3 class="section-title">ติดต่อฉัน</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <i class="bi bi-envelope-fill text-primary fs-4"></i>
+                <p class="mt-2 mb-1 fw-medium">Email</p>
+                <small class="text-secondary">your@email.com</small>
+            </div>
+
+            <div class="col-md-4">
+                <i class="bi bi-telephone-fill text-primary fs-4"></i>
+                <p class="mt-2 mb-1 fw-medium">Phone</p>
+                <small class="text-secondary">0XX-XXX-XXXX</small>
+            </div>
+
+            <div class="col-md-4">
+                <i class="bi bi-facebook text-primary fs-4"></i>
+                <p class="mt-2 mb-1 fw-medium">Social Media</p>
+                <small class="text-secondary">Facebook ของคุณ</small>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer>
+        © 2026 MEKPHAT LAMPHASI | DESIGNED WITH 💙
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
